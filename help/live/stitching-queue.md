@@ -3,7 +3,7 @@ id: stitching-queue
 title: The stitching queue
 section: Stitching
 summary: Waiting, in progress, done and failed, and what to do about a failure
-app_version: 2.8.0
+app_version: 2.8.6
 ---
 
 # The stitching queue
@@ -20,6 +20,8 @@ Cards in **Active** show:
 - **Failed** — the reason in red, with **Retry** and **Remove**.
 
 **Cancel** stops a stitch or takes it out of the queue. **Pause the queue** lets the running stitch finish, then starts nothing new until you tap **Start stitching**.
+
+Publishing a tour to Google Maps pauses the queue, because both need the whole phone (see [Publish to Google Maps](tour-publish.md)). While it publishes, **Start stitching** says **Publishing to Google Maps now · start stitching when it's done**. After it, if any 360°s are waiting, the queue stays paused until you tap **Start stitching**; with none waiting, it carries on as before.
 
 In **Completed**, tap **Preview**, **Restitch** (costs 1 token) or **Remove**. Restitching is worth it after an app update, which can bring stitching fixes and improvements.
 

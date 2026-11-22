@@ -3,7 +3,7 @@ id: tour-publish
 title: Publish to Google Maps
 section: Tour Builder
 summary: Review & publish, what it costs, and the Google Maps status screen
-app_version: 2.8.4
+app_version: 2.8.6
 ---
 
 # Publish to Google Maps
@@ -34,7 +34,9 @@ If you don't have enough tokens, you can publish the first ones your tokens cove
 
 ## Google Maps status
 
-The status screen opens after you publish, and from the menu. The upload carries on in the background, with a notification; tap it to come back to this screen. When it ends, the notification says **Publishing finished** or **Publishing stopped**, with what happened. **Cancel upload** stops what hasn't gone yet. The ones already sent stay on Google Maps.
+The status screen opens after you publish, and from the menu. The upload carries on in the background, with a notification; tap it to come back to this screen. 360°s go up at a steady pace, about 10 a minute, so Google never turns the upload away: 50 take about 5 minutes. The screen and the notification say how far it has got, like **Sent 37 of 200 · about 17 min left**. If Google asks for a pause, the upload waits a little and carries on by itself. Directions, floors and links go at the end. When it ends, the notification says **Publishing finished** or **Publishing stopped**, with what happened. **Cancel upload** stops what hasn't gone yet. The ones already sent stay on Google Maps.
+
+**Stitching waits while you publish.** Stitching and publishing both need the whole phone, so they don't run together. If 360°s are stitching or waiting to stitch when you tap Publish, the app asks **Pause stitching to publish?** Tap **Pause stitching**: the one stitching now finishes, then tap Publish again. Until it's done, Publish says **Finishing the last 360° · you can publish in a few minutes**. After the publish, if any 360°s are waiting to stitch, stitching stays paused until you tap **Start stitching** in the Queue tab, and the status at the end says so. With none waiting, stitching carries on as before. While a publish runs, **Start stitching** waits for it.
 
 Each 360° shows where it is:
 
@@ -43,11 +45,24 @@ Each 360° shows where it is:
 - **Rejected:** tap the row for Google's reason, then **Fix in Tour Builder**.
 - **Changed:** edited since it was published. It's updated the next time you publish.
 
-The screen checks with Google each time you open it. Pull down to check again — Google is asked at most once every 5 minutes. The first row is open when the screen opens; tap another row for more: its views, **Open in Google Maps**, **Share link** and **Remove from Google Maps**. Google Maps opens the 360 level, facing its front.
+The screen checks with Google each time you open it. Pull down to check again — Google is asked at most once every 5 minutes for each project, even if you close the app and open it again. The first row is open when the screen opens; tap another row for more: its views, **Open in Google Maps**, **Share link** and **Remove from Google Maps**. Google Maps opens the 360 level, facing its front.
 
-Every 360° you publish from the app can also go into Bluez360's **Explore**. The best are picked for it, and people using Bluez360 see a picked one once it's Live, with its place, your Google name and your Google picture. There's no switch to turn this off. See [Explore and the demo 360s](demos.md).
+Up to 10 360°s from each project can also go into Bluez360's **Explore**: the ones you star in **Preview tour**, or with none starred, 10 the app picks from across the tour. People using Bluez360 see a picked one once it's Live, with its place, your Google name and your Google picture. There's no switch to turn this off. See [Explore and the demo 360s](demos.md).
 
-**In Bluez360 Explore.** A 360° picked for Explore shows the Explore icon on its row, just before its state. Open the row to see **In Bluez360 Explore**, with the date it was picked. The note at the top of the screen says what the icon means. One not picked shows nothing.
+**In Bluez360 Explore.** A 360° in Explore shows the Explore icon on its row, just before its state. Open the row to see **In Bluez360 Explore**, with the date it was picked. The note at the top of the screen says what the icon means. One not picked shows nothing. Explore shows the 50 newest picked, so once newer ones push yours out, the icon goes: it is no longer in Explore. The icon follows Explore's own list, which updates once a day.
+
+## A large tour, or a poor connection
+
+You can publish hundreds of 360°s at once. The phone keeps going in the background, and you can use other apps meanwhile.
+
+- **The internet drops:** publishing waits, with **Waiting for the internet · publishing carries on when you're back online**, and carries on by itself when it's back. If it's gone for more than a couple of minutes, publishing stops. The status says how many went, then **tap Publish when you're back online to send the rest**.
+- **Google doesn't answer** a 360° after trying again: it says **Google didn't answer · publish again to send it**, and the rest carry on.
+- **A very long publish:** Android lets an app work in the background for about 6 hours a day. If a publish reaches that, it stops, with **tap Publish to send the rest**.
+- **Your tokens:** before the first new 360°, the app checks your tokens, with **Checking your tokens…**. If it can't yet, new 360°s wait, with **New 360°s not sent yet · tap Publish again in a moment**. Changes to 360°s already on Google Maps still go.
+
+- **The phone is full:** publishing stops, with **Couldn't save on the phone · free up some space, then tap Publish**. The 360°s already sent stay on Google Maps.
+
+Publish again sends only what didn't go. Nothing is sent or charged twice.
 
 ## Change a published tour
 

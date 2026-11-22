@@ -3,7 +3,7 @@ id: tour-builder
 title: Tour Builder
 section: Tour Builder
 summary: Making a project into a tour for Google Maps: opening it, the menu, and placing, linking and aligning your 360s
-app_version: 2.8.4
+app_version: 2.8.6
 ---
 
 # Tour Builder
@@ -14,6 +14,8 @@ app_version: 2.8.4
 
 - Press and hold a project, then tap **Tour Builder** (after **Share**).
 - Or open the Project explorer (☰) and tap the Tour Builder button on the project's row.
+
+With fewer than 5 tokens, both show a lock and open **Tokens** instead, so you can get more first. A project that already has 360°s on Google Maps always opens, so you can check them or take them down.
 
 If the project has no location yet, you'll see **Where is this property?** Tap **Add location**, or **Add from Google Maps** to start from 360°s you've already published.
 

@@ -3,7 +3,7 @@ id: demos
 title: Explore and the demo 360s
 section: Viewing
 summary: 360s people publish to Google Maps with Bluez360, and the sample 360
-app_version: 2.8.4
+app_version: 2.8.6
 ---
 
 # Explore and the demo 360s
@@ -22,16 +22,25 @@ app_version: 2.8.4
 
 ## New 360s
 
-- The list updates by itself when you open the app, if it was last checked more than an hour ago.
-- **Pull down** on the list to check again. If it was checked in the last hour, it says when, like **Last checked 20 min ago**, and the list stays as it is.
-- **Could not check for new 360s** means there's no connection, or Google couldn't be reached. The list stays as it was, and it tries again next time.
+- The list updates by itself once a day, when you open the app or come back to it. If there's no connection then, it tries again next time.
+- **Pull down** on the list and it says **You're all caught up.** New 360s come with the next day's update.
 
 ## Your own 360s in Explore
 
-Publish them to Google Maps with **Tour Builder** (see [Publish to Google Maps](tour-publish.md)). The best are picked for Explore, and a picked one shows there once Google puts it Live, with your Google name and picture and your project's place. On **Google Maps status**, a picked one shows the Explore icon on its row. If that place is a pin you dropped without a name, the project's name is shown instead. There's no switch to leave one out.
+Publish them to Google Maps with **Tour Builder** (see [Publish to Google Maps](tour-publish.md)). Up to 10 from each project are picked for Explore, and a picked one shows there once Google puts it Live, with your Google name and picture and your project's place. On **Google Maps status**, a picked one shows the Explore icon on its row. If that place is a pin you dropped without a name, the project's name is shown instead. There's no switch to leave one out.
 
-- **Remove from Google Maps** takes it out of Explore too.
-- One Google turns down, or one taken down on Google Maps itself, isn't shown.
+**Choose your own.** In **Preview tour**, tap **☆** at the top right while you look round a 360°. Starred ones show a small yellow star in the strip at the bottom. Tap it again to unstar.
+
+- With any starred, only the starred ones go to Explore. With none, the app picks 10, spread across the tour, and keeps the same ones each time you publish.
+- You can star up to 10. An 11th says **You can star up to 10 · unstar one to pick this one**.
+- The first star asks **Choose your own for Explore?** when some of the app's picks are in Explore now. **Star it** takes those out, so only yours show. **Cancel** stars nothing.
+- You can star a 360° that isn't on Google Maps yet. It goes to Explore once it's published.
+- Stars reach Explore the next time you publish, or open **Google Maps status**.
+- A 360° you publish again keeps its place. It's out of Explore while Google checks the new one, and back once it's Live.
+
+- **Remove from Google Maps** takes it out of Explore too, within a day or two.
+- One Google turns down, or one taken down on Google Maps itself, isn't shown. Explore checks with Google once a day, so it can take a day or two to go.
+- Explore shows the 50 newest picked. When newer ones push yours out of the 50, it leaves Explore. It stays on Google Maps.
 - 360s you add from Google Maps aren't listed.
 
 ## Good to know

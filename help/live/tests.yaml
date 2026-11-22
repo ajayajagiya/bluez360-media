@@ -233,8 +233,32 @@
   expect: [demos, tour-publish]
 - q: "What does the Explore icon on Google Maps status mean?"
   expect: tour-publish
-- q: "Explore says Could not check for new 360s"
+- q: "I pulled down on Explore and it just says You're all caught up"
   expect: demos
+- q: "Why does Explore not show my new 360 yet?"
+  expect: [demos, tour-publish]
+- q: "Publishing is slow, it says about 17 min left"
+  expect: tour-publish
+- q: "How do I choose which of my 360s go in Explore?"
+  expect: [demos, tour-preview]
+- q: "Why did the app's picks leave Explore when I starred one?"
+  expect: demos
+- q: "How many 360s from one project can be in Explore?"
+  expect: [demos, tour-publish]
+- q: "It says You can star up to 10"
+  expect: demos
+- q: "Why is stitching paused after I published my tour?"
+  expect: [tour-publish, stitching-queue]
+- q: "Start stitching says Publishing to Google Maps now"
+  expect: [stitching-queue, tour-publish]
+- q: "My internet went off while publishing, do I lose the upload?"
+  expect: tour-publish
+- q: "It says New 360s not sent yet"
+  expect: tour-publish
+- q: "Preview tour says Applying your edits"
+  expect: tour-preview
+- q: "Publishing stopped and says Couldn't save on the phone"
+  expect: tour-publish
 - q: "Explore says You're offline and the pictures are blank"
   expect: demos
 - q: "What does the Google Maps pin on a card do?"

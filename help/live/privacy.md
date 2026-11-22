@@ -3,7 +3,7 @@ id: privacy
 title: Your privacy
 section: Account and privacy
 summary: What Bluez360 keeps, and what never leaves your phone
-app_version: 2.8.0
+app_version: 2.8.6
 ---
 
 # Your privacy
@@ -32,9 +32,9 @@ We sell nothing, build no profile of you, and don't track you across other apps.
 
 Nothing goes to Google Maps until you tap **Publish** in **Tour Builder**. Then your 360s, with your blurs, positions, directions, floors and links, and your project's place when you picked it from the search, go from your phone straight to Google, under your own Google account. We never get a copy. Once Google puts one Live, anyone on Google Maps can see it, with your Google name.
 
-For each 360 you publish, we keep a short entry for Bluez360's **Explore**: its place and position, the dates it was taken and published, your Google name, a link to your Google picture, and a link to Google's small picture of the 360. Once Google puts it Live and we pick it for Explore, everyone using Bluez360 can see it there. Until then only the people at Bluez360 who pick what Explore shows can see it, and one we don't pick is deleted 30 days later. The place is your project's place, or the project's name if that place is a pin with no name. There's no switch to turn this off. To have one taken out, email us. **Remove from Google Maps** removes its entry too, and one Google turns down is taken out the next time the app checks with Google.
+For each 360 you publish, we keep a short entry for Bluez360's **Explore**: its place and position, the dates it was taken and published, your Google name, a link to your Google picture, and a link to Google's small picture of the 360. Once Google puts it Live and we pick it for Explore, everyone using Bluez360 can see it there. Until then only the people at Bluez360 who pick what Explore shows can see it, and one we don't pick is deleted 30 days later. Explore shows the 50 newest picked; when newer ones push one out, its entry is deleted. The place is your project's place, or the project's name if that place is a pin with no name. There's no switch to turn this off. To have one taken out, email us. Once a day our server asks Google whether each 360 in Explore is still on Google Maps. One that's gone, because you used **Remove from Google Maps**, took it down on Google Maps itself, or Google turned it down, is taken out of Explore within a day or two. Its entry is deleted when we check it, or when newer ones push it out of Explore's 50.
 
-When you look at Explore, its pictures and 360s come straight from Google to your phone, as on Google Maps, and the app asks Google which ones are Live. We keep no record of what you look at.
+When you look at Explore, its pictures and 360s come straight from Google to your phone, as on Google Maps. We keep no record of what you look at.
 
 Faces are found on your phone. Nothing is sent anywhere to find them. 360s you add from Google Maps come straight from your Google account to your phone, and get no Explore entry.
 
