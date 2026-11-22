@@ -12,6 +12,7 @@ Help & support), or email **bluez360.studio@gmail.com**.
 
 - `what-is-bluez360` · **What Bluez360 does** — capture a 360 on your phone, stitch it, view and share it
 - `sign-in` · **Signing in** — Google sign-in, and why the app needs it
+- `age-check` · **Age check** — why some people see "Bluez360 is for adults" or "Confirm your age"
 - `permissions` · **Permissions the app asks for** — camera, location, notifications, and what happens if you say no
 - `home-tabs` · **Explore, Gallery and Queue** — the three tabs in the bar at the bottom, and your picture at the top right
 - `first-run` · **The first-run guide** — the short walk-through on your first visit

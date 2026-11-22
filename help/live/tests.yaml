@@ -17,6 +17,10 @@
   expect: sign-in
 - q: "How do I log out?"
   expect: sign-in
+- q: "Why does the app say Bluez360 is for adults?"
+  expect: age-check
+- q: "The app wants me to confirm my age in the Play Store, why?"
+  expect: age-check
 - q: "Why does the app want my location?"
   expect: permissions
 - q: "I said no to camera access, how do I turn it back on?"

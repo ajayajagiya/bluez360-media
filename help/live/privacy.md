@@ -3,7 +3,7 @@ id: privacy
 title: Your privacy
 section: Account and privacy
 summary: What Bluez360 keeps, and what never leaves your phone
-app_version: 2.8.6
+app_version: 2.8.7
 ---
 
 # Your privacy
@@ -43,6 +43,10 @@ Faces are found on your phone. Nothing is sent anywhere to find them. 360s you a
 Questions you type to **Blueezee** are sent to Google Gemini to write the answer. Google may use them to improve its products, and people at Google may read them, so don't type personal details.
 
 Your chat is kept on your phone only, for 7 days after your last message, so you can come back to an answer. To remove it sooner, tap **⋮** then **Clear chat**. Signing out also clears it. We don't save chats on our servers; we only keep a count of your questions today.
+
+## Age check
+
+Bluez360 is for adults. Where the law asks Google Play to share your age (California and Brazil from January 2027), the app asks Google Play when it opens whether you are 18 or over. Google Play's answer and its date stay on your phone: they never reach us, and they are never used for ads or anything else. Everywhere else the app asks Google Play nothing. See [Age check](age-check.md).
 
 ## When you delete your account
 
