@@ -4,6 +4,7 @@ title: What Bluez360 does
 section: Getting started
 summary: Capture a 360 on your phone, stitch it, view and share it
 app_version: 2.8.4
+video: dITfODPHh2c | 52 | Bluez360 in under a minute
 ---
 
 # What Bluez360 does

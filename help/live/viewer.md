@@ -4,6 +4,7 @@ title: The 360 viewer
 section: Viewing
 summary: Look around, zoom, turn 90°, auto-rotate, compass mode, reset — and 360s from Explore
 app_version: 2.8.0
+video: hDdt9klgG_w | 27 | View a 360° photo
 ---
 
 # The 360 viewer

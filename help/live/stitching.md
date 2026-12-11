@@ -4,6 +4,7 @@ title: Stitching on your phone
 section: Stitching
 summary: What stitching is, and "Capture only" vs "On phone"
 app_version: 1.9.9
+video: oItXT708dpw | 28 | Stitch a 360° on your phone
 ---
 
 # Stitching on your phone

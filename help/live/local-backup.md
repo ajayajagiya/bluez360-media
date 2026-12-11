@@ -4,6 +4,7 @@ title: Back up to your phone
 section: Sharing and backup
 summary: Saving a 360, area or project as a .bz360 file in Download/Bluez360
 app_version: 2.8.4
+video: _gvQLj-H8yA | 29 | Back up and restore a 360°
 ---
 
 # Back up to your phone

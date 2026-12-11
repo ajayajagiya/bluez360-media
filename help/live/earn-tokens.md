@@ -4,6 +4,7 @@ title: Earning tokens
 section: Tokens
 summary: Watching ads and inviting friends
 app_version: 1.9.7
+video: 1y_Y6dVI9lo | 28 | Earn a free token by watching an ad
 ---
 
 # Earning tokens

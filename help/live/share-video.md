@@ -4,6 +4,7 @@ title: Share a 360 as a video
 section: Sharing and backup
 summary: Turning a 360 into a short tall video
 app_version: 2.8.5
+video: xh-FPkkcT9g | 25 | Share a 360° as an image or video
 ---
 
 # Share a 360° as a video

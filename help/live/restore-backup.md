@@ -4,6 +4,7 @@ title: Restore a backup
 section: Sharing and backup
 summary: Opening a .bz360 file, and what gets skipped
 app_version: 2.8.4
+video: _gvQLj-H8yA | 29 | Back up and restore a 360°
 ---
 
 # Restore a backup

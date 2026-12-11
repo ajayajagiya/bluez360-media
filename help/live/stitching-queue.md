@@ -4,6 +4,7 @@ title: The stitching queue
 section: Stitching
 summary: Waiting, in progress, done and failed, and what to do about a failure
 app_version: 2.8.6
+video: oItXT708dpw | 28 | Stitch a 360° on your phone
 ---
 
 # The stitching queue

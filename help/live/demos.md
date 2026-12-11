@@ -4,6 +4,7 @@ title: Explore and the demo 360s
 section: Viewing
 summary: 360s people publish to Google Maps with Bluez360, and the sample 360
 app_version: 2.8.6
+video: svHcOIMyC1w | 28 | Explore 360° tours and open them on Google Maps
 ---
 
 # Explore and the demo 360s

@@ -4,6 +4,7 @@ title: Tour Builder
 section: Tour Builder
 summary: Making a project into a tour for Google Maps: opening it, the menu, and placing, linking and aligning your 360s
 app_version: 2.8.6
+video: Sp2L24TAB7M | 29 | Build a tour on the map: place, link, align
 ---
 
 # Tour Builder

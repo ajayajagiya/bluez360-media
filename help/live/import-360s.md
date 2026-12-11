@@ -4,6 +4,7 @@ title: Import 360s from your phone
 section: Projects and areas
 summary: Bringing 360s from another camera or app into an area, and why one is skipped
 app_version: 2.8.4
+video: 2sT8dQcvK7c | 28 | Import 360°s from any camera
 ---
 
 # Import 360s from your phone

@@ -4,6 +4,7 @@ title: Preview your tour
 section: Tour Builder
 summary: Walking through your tour in the app before it goes on Google Maps
 app_version: 2.8.6
+video: Bk-FlqdrETY | 31 | Preview your tour
 ---
 
 # Preview your tour

@@ -4,6 +4,7 @@ title: Capture a 360
 section: Capture
 summary: Following the dots, step by step
 app_version: 1.9.3
+video: 8px97jZ3FV8 | 23 | Capture a 360° with your phone
 ---
 
 # Capture a 360

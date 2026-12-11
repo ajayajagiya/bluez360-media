@@ -4,6 +4,7 @@ title: Blur faces and number plates
 section: Tour Builder
 summary: Blurring faces and number plates before a tour goes on Google Maps
 app_version: 2.8.4
+video: 92QvDk6AWyI | 30 | Blur faces with AI
 ---
 
 # Blur faces and number plates

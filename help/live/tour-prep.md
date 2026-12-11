@@ -4,6 +4,8 @@ title: Remove the tripod, and colour your tour
 section: Tour Builder
 summary: Nadir fix takes the tripod and its shadow out of the ground under each 360; Colour gives the tour a look
 app_version: 2.8.4
+video: YR0t2x20lMY | 28 | Remove the tripod with AI
+video: cPJ23I7zbVs | 28 | Colour your 360°
 ---
 
 # Remove the tripod, and colour your tour

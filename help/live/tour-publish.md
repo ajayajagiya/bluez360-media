@@ -4,6 +4,7 @@ title: Publish to Google Maps
 section: Tour Builder
 summary: Review & publish, what it costs, and the Google Maps status screen
 app_version: 2.8.6
+video: qEihofI1Z0E | 29 | Publish your tour to Google Maps
 ---
 
 # Publish to Google Maps

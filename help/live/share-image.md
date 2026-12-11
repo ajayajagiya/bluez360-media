@@ -4,6 +4,7 @@ title: Share a 360 image
 section: Sharing and backup
 summary: Sending a 360 to other apps
 app_version: 1.9.3
+video: xh-FPkkcT9g | 25 | Share a 360° as an image or video
 ---
 
 # Share a 360° image

@@ -4,6 +4,7 @@ title: How your 360s are organised
 section: Projects and areas
 summary: Projects, areas inside them, and 360s inside those
 app_version: 1.9.3
+video: mA-jLfZlzL0 | 38 | Create a project and organise it by area
 ---
 
 # How your 360s are organised
