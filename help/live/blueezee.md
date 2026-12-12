@@ -18,7 +18,7 @@ Blueezee is Bluez360's help assistant, your 360° guide. Her name comes from **B
 
 ## What Blueezee can do
 
-- Answer from these help pages only. Under each answer, **From:** shows the page it came from; tap it to read the whole page.
+- Answer from these help pages only. Under each answer, **From:** shows the page it came from; tap it to read the whole page. When that page has a short how-to video, **Watch:** under it opens the video on YouTube.
 - Explain how to do something, and why or when you'd want to.
 - Remember the last few messages, so you can ask a follow-up like "and how do I undo that?".
 
